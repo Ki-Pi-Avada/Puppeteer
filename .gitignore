@@ -1,0 +1,46 @@
+# Node modules
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory
+coverage/
+
+# Puppeteer Chromium
+.chromium/
+.local-chromium/
+
+# Environment variables
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE folders
+.vscode/
+.idea/
+
+# Test artifacts
+screenshots/
+videos/
+reports/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Package lock optional (если не требуется)
+# package-lock.json
